@@ -1,0 +1,2 @@
+<h1>The Chess In Ohio wiki!</h1>
+<p>Chess In Ohio is a crazy version of Chess with many more pieces, moves, and a 69 by 69 board</p>
