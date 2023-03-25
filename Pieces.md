@@ -1,4 +1,23 @@
-<h1>Pieces</h1>
 <p>There are many pieces in Chess in Ohio. They can do many different things. Some may require doing things other than moving other pieces.</p>
+<h1>Diagram</h1>
+<p>The diagram will be a rectangle of 0s of size depending on the piece's movement. The spot where the piece will be would be marked with a P, and the spot(s) where it can move would be marked with a #. The spots that can only be reached by taking a piece would be marked with an X.If the piece can move along a line, it would be marked with a ^. (Ex.):<br>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
+<h1>Original Pieces</h1>
+<p>These are the pieces that already exist in Chess. They will be went over here.</p>
 <h2>Pawn</h2>
-<p>pawn</p>
+<p>The pawn is a simple piece. It can move forward 1 square, and can only take a piece diagonally.</p>
+<p>X#X<br>0P0</p>
+<h2>Knight</h2>
+<p>The knight can move in an L shape. 2 spaces in any direction, and 1 space in a perpendicular direction. It can jump over pieces, which can be good in some situations.</p>
+<p>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
+<h2>Bishop</h2>
+<p>The bishop can only move diagonally.</p>
+<p>^0^<br>0P0<br>^0^</p>
+<h2>Rook</h2>
+<p>The rook can only move horizontally or vertically.</p>
+<p>0^0<br>^P^<br>0^0</p>
+<h2>Queen</h2>
+<p>The queen is the most powerful piece in normal Chess. It can move horizontally, vertically, or diagonally.</p>
+<p>^^^<br>^P^<br>^^^</p>
+<h2>King</h2>
+<p>The king is the most important piece in the game. It can go to the surrounding squares.</p>
+<p>###<br>#P#<br>###</p>
