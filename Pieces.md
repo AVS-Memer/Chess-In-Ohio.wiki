@@ -31,3 +31,6 @@
 <h2>Archbishop</h2>
 <p>A combination of the knight and bishop.</p>
 <p>^#0#^<br>##0##<br>00P00<br>##0##<br>^#0#^</p>
+<h2>Border Queen</h2>
+<p>Can only move on the borders of the board</p>
+<p>#00<br>#00<br>P##</p>
