@@ -21,3 +21,13 @@
 <h2>King</h2>
 <p>The king is the most important piece in the game. It can go to the surrounding squares.</p>
 <p>###<br>#P#<br>###</p>
+<h1>New Pieces</h1>
+<h2>Amazon</h2>
+<p>A combination of the knight and queen.</p>
+<p>^#^#^<br>#####<br>^#P#^<br>#####<br>^#^#^</p>
+<h2>Chancellor</h2>
+<p>A combination of the knight and rook.</p>
+<p><p>0#^#0<br>#0#0#<br>^#P#^<br>#0#0#<br>0#^#0</p></p>
+<h2>Archbishop</h2>
+<p>A combination of the knight and bishop.</p>
+<p>^#0#^<br>##0##<br>00P00<br>##0##<br>^#0#^</p>
