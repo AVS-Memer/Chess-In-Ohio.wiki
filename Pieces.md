@@ -7,7 +7,7 @@
 <p>The pawn is a simple piece. It can move forward 1 square, and can only take a piece diagonally.</p>
 <p>XZX<br>0P0</p>
 <h2>Knight</h2>
-<p>The knight can move in an L shape. 2 spaces in any direction, and 1 space in a perpendicular direction. It can jump over pieces, which can be good in some situations.</p>
+<p>The knight can move in an L shape. 2 spaces in any direction, and 1 space in a perpendicular direction. It can jump over pieces.</p>
 <p>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
 <h2>Bishop</h2>
 <p>The bishop can only move diagonally.</p>
@@ -84,3 +84,23 @@
 <h2>Son of the Amazon</h2>
 <p>It moves like a niftic.</p>
 <p>0#0#0<br>#0#0#<br>0#P#0<br>#0#0#<br>0#0#0</p>
+<h2>Monk</h2>
+<p>A combination of the knight, elephant, rookatche, and king.</p>
+<p>#####<br>#####<br>##P##<br>#####<br>#####</p>
+<h2>Officator</h2>
+<p>It can move like a king, even off of the board.</p>
+<p>###<br>#P#<br>###</p>
+<h2>Weakling</h2>
+<p>It can move like a officator, but it cannot capture.</p>
+<p>ZZZ<br>ZPZ<br>ZZZ</p>
+<h2>Swetaaboing</h2>
+<p>A combination of the bishop and pawn-gouch.</p>
+<p>^#^<br>#P#<br>^#^</p>
+<h2>Llama</h2>
+<p>Moves like a knight but cannot jump over pieces.</p>
+<p>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
+<h2>Camel</h2>
+<p>Moves like a llama but can only be captured by a more powerful piece.</p>
+<p>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
+<h2>Ducktif</h2>
+<p>An unmovable blockade. You can use a move to place a ducktif somewhere. There have to be at least 2 squares without a ducktif on the board</p>
