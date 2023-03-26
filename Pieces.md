@@ -1,11 +1,11 @@
 <p>There are many pieces in Chess in Ohio. They can do many different things. Some may require doing things other than moving other pieces.</p>
 <h1>Diagram</h1>
-<p>The diagram will be a rectangle of 0s of size depending on the piece's movement. The spot where the piece will be would be marked with a P, and the spot(s) where it can move would be marked with a #. The spots that can only be reached by taking a piece would be marked with an X. The spots that have to be empty would be marked with a Z. If the piece can move along a line, it would be marked with a ^. If the piece can capture along a line, it would be marked with a V. If a piece can move along a line without capturing, it would be marked with a S. (Ex.):<br>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
+<p>The diagram will be a rectangle of 0s of size depending on the piece's movement. The spot where the piece will be would be marked with a P, and the spot(s) where it can move would be marked with a #. The spots that can only be reached by taking a piece would be marked with an X. The spots that have to be empty would be marked with a Z. The spots with one of your other pieces would be marked with a B. If the piece can move along a line, it would be marked with a ^. If the piece can capture along a line, it would be marked with a V. If a piece can move along a line without capturing, it would be marked with a S. (Ex.):<br>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
 <h1>Original Pieces</h1>
 <p>These are the pieces that already exist in Chess. They will be went over here.</p>
 <h2>Pawn</h2>
 <p>The pawn is a simple piece. It can move forward 1 square, and can only take a piece diagonally.</p>
-<p>X#X<br>0P0</p>
+<p>XZX<br>0P0</p>
 <h2>Knight</h2>
 <p>The knight can move in an L shape. 2 spaces in any direction, and 1 space in a perpendicular direction. It can jump over pieces, which can be good in some situations.</p>
 <p>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
@@ -50,3 +50,37 @@
 <p>0V0<br>^P^<br>0V0</p>
 <h2>Cannon</h2>
 <p>It can move horizontally, and take everything in it's column as well as the adjacent files without moving.</p>
+<p>VVV<br>^P^<br>VVV</p>
+<h2>Elephant</h2>
+<p>It can jump 2 squares diagonally.</p>
+<p>#000#<br>00000<br>00P00<br>00000<br>#000#</p>
+<h2>Rookatche</h2>
+<p>It can jump horizontally or vertically 2 squares.</p>
+<p>00#00<br>00000<br>#0P0#<br>00000<br>00#00</p>
+<h2>Trapper</h2>
+<p>A combination of the knight, elephant, and rookatche.</p>
+<p>#####<br>#000#<br>#0P0#<br>#000#<br>#####</p>
+<h2>Bangdum</h2>
+<p>Can move to a square adjacent of another piece. Cannot capture or get captured.</p>
+<p>0Z0<br>ZBZ<br>0Z0</p>
+<h2>Horsey-mom</h2>
+<p>It can move like a horse, or can go an extra space further.</p>
+<p>00#0#00<br>00#0#00<br>##000##<br>000P000<br>##000##<br>00#0#00<br>00#0#00</p>
+<h2>Pawn-gouch</h2>
+<p>It can move 1 square horizontally or vertically</p>
+<p>0#0<br>#P#<br>0#0</p>
+<h2>Resigner</h2>
+<p>Moving this piece makes you lose the game. It can move like A bishop.</p>
+<p>^0^<br>0P0<br>^0^</p>
+<h2>Bozo</h2>
+<p>It can move like a bishop after the king is taken.</p>
+<p>^0^<br>0P0<br>^0^</p>
+<h2>Niftic</h2>
+<p>A combination of the pawn-gouch and the knight.</p>
+<p>0#0#0<br>#0#0#<br>0#P#0<br>#0#0#<br>0#0#0</p>
+<h2>Prince</h2>
+<p>It moves like a pawn-gouch.</p>
+<p>0#0<br>#P#<br>0#0</p>
+<h2>Son of the Amazon</h2>
+<p>It moves like a niftic.</p>
+<p>0#0#0<br>#0#0#<br>0#P#0<br>#0#0#<br>0#0#0</p>
