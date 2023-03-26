@@ -1,6 +1,6 @@
 <p>There are many pieces in Chess in Ohio. They can do many different things. Some may require doing things other than moving other pieces.</p>
 <h1>Diagram</h1>
-<p>The diagram will be a rectangle of 0s of size depending on the piece's movement. The spot where the piece will be would be marked with a P, and the spot(s) where it can move would be marked with a #. The spots that can only be reached by taking a piece would be marked with an X.If the piece can move along a line, it would be marked with a ^. (Ex.):<br>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
+<p>The diagram will be a rectangle of 0s of size depending on the piece's movement. The spot where the piece will be would be marked with a P, and the spot(s) where it can move would be marked with a #. The spots that can only be reached by taking a piece would be marked with an X. The spots that have to be empty would be marked with a N. If the piece can move along a line, it would be marked with a ^. If the piece can capture along a line, it would be marked with a V. (Ex.):<br>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
 <h1>Original Pieces</h1>
 <p>These are the pieces that already exist in Chess. They will be went over here.</p>
 <h2>Pawn</h2>
@@ -33,4 +33,14 @@
 <p>^#0#^<br>##0##<br>00P00<br>##0##<br>^#0#^</p>
 <h2>Border Queen</h2>
 <p>Can only move on the borders of the board</p>
-<p>#00<br>#00<br>P##</p>
+<p>#00 ... 00#<br>#00 ... 000<br>#00 ... 000<br>.<br>.<br>.<br>#00 ... 000<br>#00 ... 000<br>P## ... ###</p>
+<h2>Horseking</h2>
+<p>A combination of the knight and king. If white loses in rock paper scissors in the beginning of the game, it is played with the horseking.</p>
+<p>0#0#0<br>#####<br>0#P#0<br>#####<br>0#0#0</p>
+<h2>Duplicator</h2>
+<p>Duplicates whenever it moves.</p>
+<h2>Harvester</h2>
+<p>Can move in 1 non-diagonal square, or take every piece in a diagonal until the last piece in the diagonal.</p>
+<p>V#V<br>#P#<br>V#V</p>
+<h2>Shield</h2>
+<p></p>
