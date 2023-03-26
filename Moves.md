@@ -1,4 +1,30 @@
 <p>There are many moves you can do other than moving pieces, which would still take up a move.</p>
 <h1>Move choices</h1>
 <h2>Originality</h2>
-<p>The opponent can only move one of the 6 original pieces.</p>
+<p>The opponent can only move one of the 6 original pieces from normal chess.</p>
+<h2>Rage</h2>
+<p>Throw the board at your opponent, and fight them. If you win, the game is a draw. If you lose, you lose the game.</p>
+<h2>Dice</h2>
+<p>Roll a six sided die.</p>
+<h3>1</h3>
+<p>Your opponent wins.</p>
+<h3>2</h3>
+<p>You use the originality move</p>
+<h3>3</h3>
+<p>Have a normal move.</p>
+<h3>4</h3>
+<p>You tell your opponent which piece is your resigner.</p>
+<h3>5</h3>
+<p>Reroll</p>
+<h3>6</h3>
+<p>Your opponent loses their most powerful piece.</p>
+<h2>Wordle</h2>
+<p>You think of a 5 letter word. If your opponent guesses it, they get an amazon, and you decide where you put it. If your opponent fails to guess it, you get a niftic, and your opponent decides where to put it, but they may not take it next move.</p>
+<h2>L</h2>
+<p>Put an L in front of your opponent as they do their next move.</p>
+<h2>Minecraft</h2>
+<p>Put a Minecraft block somewhere to block your opponent's view.</p>
+<h2>Pay to win</h2>
+<p>Give a dollar to your opponent for a bishop that can be placed on any square.</p>
+<h2>Loud</h2>
+<p>See who talks louder. The louder person will get a pawn-gouch.</p>
