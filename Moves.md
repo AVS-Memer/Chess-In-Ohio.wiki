@@ -1,5 +1,6 @@
 <p>There are many moves you can do other than moving pieces, which would still take up a move.</p>
-<h1>Move choices</h1>
+<h1>Special moves</h1>
+<h1>Other choices for moves</h1>
 <h2>Originality</h2>
 <p>The opponent can only move one of the 6 original pieces from normal chess.</p>
 <h2>Rage</h2>
@@ -28,3 +29,9 @@
 <p>Give a dollar to your opponent for a bishop that can be placed on any square.</p>
 <h2>Be loud</h2>
 <p>See who talks louder. The louder person will get a pawn-gouch.</p>
+<h2>Pawn combine</h2>
+<p>Flip a coin. If heads, take any 8 pawns and turn them into a zeta</p>
+<h2>Punch</h2>
+<p>Flip a coin. If heads, punch your opponent in the face. If tails, they get to punch you in the face.</p>
+<h2>Trash talk</h2>
+<p>Trash talk to your opponent. They will recieve a pawn-gouch.</p>
