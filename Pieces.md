@@ -104,4 +104,4 @@
 <p>Moves like a llama but can only be captured by a more powerful piece.</p>
 <p>0#0#0<br>#000#<br>00P00<br>#000#<br>0#0#0</p>
 <h2>Ducktif</h2>
-<p>An unmovable blockade. You can use a move to place a ducktif somewhere. There have to be at least 2 squares without a ducktif on the board</p>
+<p>An unmovable blockade.</p>
