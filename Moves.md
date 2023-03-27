@@ -22,6 +22,8 @@
 <p>Your opponent loses their most powerful piece.</p>
 <h2>Wordle</h2>
 <p>You think of a 5 letter word. If your opponent guesses it, they get an amazon, and you decide where you put it. If your opponent fails to guess it, you get a niftic, and your opponent decides where to put it, but they may not take it next move.</p>
+<h2>Spawn ducktif</h2>
+<p>You can place a ducktif somewhere. There have to be at least 2 squares without a ducktif on the board for you to put one.</p>
 <h2>L</h2>
 <p>Put an L in front of your opponent as they do their next move.</p>
 <h2>Minecraft</h2>
