@@ -38,7 +38,8 @@
 <p>A combination of the knight and king. If white loses in rock paper scissors in the beginning of the game, it is played with the horseking.</p>
 <p>0#0#0<br>#####<br>0#P#0<br>#####<br>0#0#0</p>
 <h2>Duplicator</h2>
-<p>Duplicates whenever it moves.</p>
+<p>Duplicates whenever it moves. It can move 1 square diagonally.</p>
+<p>#0#<br>0P0<br>#0#</p>
 <h2>Harvester</h2>
 <p>Can move in 1 non-diagonal square, or take every piece in a diagonal until the last piece in the diagonal.</p>
 <p>V#V<br>#P#<br>V#V</p>
