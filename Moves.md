@@ -36,3 +36,5 @@
 <p>Flip a coin. If heads, punch your opponent in the face. If tails, they get to punch you in the face.</p>
 <h2>Trash talk</h2>
 <p>Trash talk to your opponent. They will recieve a pawn-gouch.</p>
+<h2>Llama bet</h2>
+<p>You say "llama betcha" and your opponent has to say the number of llamas you have in the next second. If they don't say it, all of your llamas obtain the ability to jump other pieces like a horse (they're still known as llamas)</p>
