@@ -1,5 +1,6 @@
 <p>There are many moves you can do other than moving pieces, which would still take up a move.</p>
 <h1>Special moves</h1>
+<p>Empty right now</p>
 <h1>Other choices for moves</h1>
 <h2>Originality</h2>
 <p>The opponent can only move one of the 6 original pieces from normal chess.</p>
