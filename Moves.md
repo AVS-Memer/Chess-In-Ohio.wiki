@@ -26,5 +26,5 @@
 <p>Put a Minecraft block somewhere to block your opponent's view.</p>
 <h2>Pay to win</h2>
 <p>Give a dollar to your opponent for a bishop that can be placed on any square.</p>
-<h2>Loud</h2>
+<h2>Be loud</h2>
 <p>See who talks louder. The louder person will get a pawn-gouch.</p>
