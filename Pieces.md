@@ -51,7 +51,7 @@
 <p>0V0<br>^P^<br>0V0</p>
 <h2>Cannon</h2>
 <p>It can move horizontally, and take everything in it's column as well as the adjacent files without moving.</p>
-<p>VVV<br>^P^<br>VVV</p>
+<p>VVV<br>SPS<br>VVV</p>
 <h2>Elephant</h2>
 <p>It can jump 2 squares diagonally.</p>
 <p>#000#<br>00000<br>00P00<br>00000<br>#000#</p>
