@@ -4,7 +4,7 @@
 <h1>Original Pieces</h1>
 <p>These are the pieces that already exist in Chess. They will be went over here.</p>
 <h2>Pawn</h2>
-<p>The pawn is a simple piece. It can move forward 1 square, and can only take a piece diagonally.</p>
+<p>The pawn can move forward 1 square, and can only take a piece diagonally. On its first move, it is allowed to move 2 squares forward.</p>
 <p>XZX<br>0P0</p>
 <h2>Knight</h2>
 <p>The knight can move in an L shape. 2 spaces in any direction, and 1 space in a perpendicular direction. It can jump over pieces.</p>
