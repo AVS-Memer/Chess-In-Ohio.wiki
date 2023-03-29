@@ -6,7 +6,7 @@
 <p>If a pawn moves 2 spaces, the opponent's pawn can still capture the pawn by going to the space that the pawn skipped.</p>
 <h2>Sacrifice</h2>
 <p>Take 9 pawns and replace them with a chancellor. You can still do your move.</p>
-<h2>Draw without consent</h2>
+<h2>Resignation draw</h2>
 <p>If the resigner kills the king or last prince and they would normally lose, the game would become a draw.</p>
 <h2>Reproduction</h2>
 <p>The king and queen must be adjacent to each other for 2 moves, and you can declare when you want the process to begin. This counts as a move. The queen is unable to move for the next 10 moves, and there must be an open space next to the queen to make a prince, otherwise the prince is aborted.</p>
@@ -48,6 +48,6 @@
 <h2>Punch</h2>
 <p>Flip a coin. If heads, punch your opponent in the face. If tails, they get to punch you in the face.</p>
 <h2>Trash talk</h2>
-<p>Trash talk to your opponent. They will recieve a pawn-gouch.</p>
+<p>Trash talk to your opponent. They will receive a pawn-gouch.</p>
 <h2>Llama bet</h2>
 <p>You say "llama betcha" and your opponent has to say the number of llamas you have in the next second. If they don't say it, all of your llamas obtain the ability to jump other pieces like a horse (they're still known as llamas)</p>
