@@ -71,7 +71,7 @@
 <p>It can move 1 square horizontally or vertically</p>
 <p>0#0<br>#P#<br>0#0</p>
 <h2>Resigner</h2>
-<p>Moving this piece makes you lose the game. It can move like A bishop.</p>
+<p>Moving this piece makes you lose the game. It can move like a bishop.</p>
 <p>^0^<br>0P0<br>^0^</p>
 <h2>Bozo</h2>
 <p>It can move like a bishop after the king is taken.</p>
