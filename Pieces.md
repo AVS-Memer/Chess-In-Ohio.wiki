@@ -86,8 +86,8 @@
 <p>It moves like a niftic.</p>
 <p>0#0#0<br>#0#0#<br>0#P#0<br>#0#0#<br>0#0#0</p>
 <h2>Monk</h2>
-<p>A combination of the knight, elephant, rookatche, and king.</p>
-<p>#####<br>#####<br>##P##<br>#####<br>#####</p>
+<p>It can move like a king, but it can also move twice as far.</p>
+<p>#0#0#<br>0###0<br>##P##<br>0###0<br>#0#0#</p>
 <h2>Officator</h2>
 <p>It can move like a king, even off of the board.</p>
 <p>###<br>#P#<br>###</p>
