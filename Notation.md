@@ -36,8 +36,9 @@
 <li>Camel: CM</li>
 <li>Ducktif: DK</li></b></ul>
 <h1>Special Moves</h1>
-<ul><b><li>Castle horizontally: O-O</li>
-<li>Castle vertically: O-O-O</li>
+<ul><b><li>Castle to the right: O-O</li>
+<li>Castle to the left: O-O-O</li>
+<li>Castle vertically: O-O-O-O</li>
 <li>Sacrifice: NPS</li>
 <li>Reproduction: R</li>
 <li>Amazonian reproduction: AZ-R</li>
