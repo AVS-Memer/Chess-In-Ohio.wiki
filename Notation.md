@@ -36,6 +36,13 @@
 <li>Camel: CM</li>
 <li>Ducktif: DK</li></b></ul>
 <h1>Special Moves</h1>
-<ul><b><li>O-O: Castle horizontally</li>
-<li>O-O-O: Castle vertically</li>
-<li>NPS
+<ul><b><li>Castle horizontally: O-O</li>
+<li>Castle vertically: O-O-O</li>
+<li>Sacrifice: NPS</li>
+<li>Reproduction: R</li>
+<li>Amazonian reproduction: AZ-R</li>
+<li>Skip: 0</li>
+<li>Originality: OR</li>
+<li>Resigner: %(coordinates)</li>
+<li>6 on dice: D6</li>
+<li>Pawn promotion: (file)=(promote piece)</li></b></ul>
