@@ -1,6 +1,15 @@
 <p>There are many moves you can do other than moving pieces, which would still take up a move.</p>
 <h1>Special moves</h1>
-<p>Empty right now</p>
+<h2>Castle</h2>
+<p>Move the king 2 spaces towards a rook. move the rook to the space between where the king was and the king is. The king and rook cannot have moved before this.</p>
+<h2>En Passant</h2>
+<p>If a pawn moves 2 spaces, the opponent's pawn can still capture the pawn by going to the space that the pawn skipped.</p>
+<h2>Sacrifice</h2>
+<p>Take 9 pawns and replace them with a chancellor. You can still do your move.</p>
+<h2>Reproduction</h2>
+<p>The king and queen must be adjacent to each other for 2 moves, and you can declare when you want the process to begin. This counts as a move. The queen is unable to move for the next 10 moves, and there must be an open space next to the queen to make a prince, otherwise the prince is aborted.</p>
+<h2>Amazonian reproduction</h2>
+<p>Same Reproduction, but it’s with the horseking and the amazon, where the amazon is unable to move for the next 15 moves and makes a son of the amazon.</p>
 <h1>Other choices for moves</h1>
 <h2>Originality</h2>
 <p>The opponent can only move one of the 6 original pieces from normal chess.</p>
