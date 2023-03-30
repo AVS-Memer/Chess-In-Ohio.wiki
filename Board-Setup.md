@@ -1,0 +1,36 @@
+<h1>Board</h1>
+<p>The board is 69 by 69 squares, notated as 2 letters for the files and 2 numbers for the rows.</p>
+<h1>Pieces</h1>
+<ul><b><li>Pawn (133)</li>
+<li>Knight (8)</li>
+<li>Bishop (7)</li>
+<li>Rook (4)</li>
+<li>Queen (1)</li>
+<li>King (1)</li>
+<li>Amazon (1)</li>
+<li>Chancellor (2)</li>
+<li>Archibishop (2)</li>
+<li>Border Queen (1) </li>
+<li>Horseking (0)</li>
+<li>Duplicator (4)</li>
+<li>Harvester (4)</li>
+<li>Shield (18)</li>
+<li>Nuke (2)</li>
+<li>Cannon (2)</li>
+<li>Trapper (2)</li>
+<li>Elephant (8)</li>
+<li>Rookatche (8)</li>
+<li>Bangdum (16)</li>
+<li>Horsey-mom (4)</li>
+<li>Pawn-gouch (40)</li>
+<li>Niftic (4)</li>
+<li>Prince (0)</li>
+<li>Son of The Amazon (0)</li>
+<li>Monk (8)</li>
+<li>Officator (8)</li>
+<li>Weakling (20)</li>
+<li>Zeta (4)</li>
+<li>Swetaaboing (4)</li>
+<li>Llama (8)</li>
+<li>Camel (8)</li>
+<li>Ducktif (0)</li></b></ul>
