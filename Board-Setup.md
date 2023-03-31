@@ -34,3 +34,9 @@
 <li>Llama (8)</li>
 <li>Camel (8)</li>
 <li>Ducktif (0)</li></b></ul>
+<h1>Setup</h1>
+<p>There are seven diamonds connected by shields, with a pawn border.</p>
+<h2>Diamond 1</h2>
+<table>
+<tr></tr>
+</table>
