@@ -38,5 +38,28 @@
 <p>There are seven diamonds connected by shields, with a pawn border.</p>
 <h2>Diamond 1</h2>
 <table>
-<tr></tr>
+<tr><td></td><td></td><td></td><td>HM</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>OF</td><td>MK</td><td>OF</td><td></td><td></td></tr>
+<tr><td></td><td>OF</td><td>BZ</td><td>MK</td><td>BZ</td><td>OF</td><td></td></tr>
+<tr><td>HM</td><td>MK</td><td>MK</td><td>ZT</td><td>MK</td><td>MK</td><td>HM</td></tr>
+<tr><td></td><td>OF</td><td>BZ</td><td>MK</td><td>BZ</td><td>OF</td><td></td></tr>
+<tr><td></td><td></td><td>OF</td><td>MK</td><td>OF</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>HM</td><td></td><td></td><td></td></tr>
 </table>
+<h2>Diamond 2</h2>
+<table>
+<tr><td></td><td></td><td></td><td>HV</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>OF</td><td>MK</td><td>OF</td><td></td><td></td></tr>
+<tr><td></td><td>OF</td><td>BZ</td><td>MK</td><td>BZ</td><td>OF</td><td></td></tr>
+<tr><td>HV</td><td>MK</td><td>MK</td><td>ZT</td><td>MK</td><td>MK</td><td>HV</td></tr>
+<tr><td></td><td>OF</td><td>BZ</td><td>MK</td><td>BZ</td><td>OF</td><td></td></tr>
+<tr><td></td><td></td><td>OF</td><td>MK</td><td>OF</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>HV</td><td></td><td></td><td></td></tr>
+</table>
+			HV			
+		WK	WK	WK		
+	WK	PG	PG	PG	WK	
+HV	WK	PG	NZ	PG	WK	HV
+	WK	PG	PG	PG	WK	
+		WK	WK	WK		
+			HV			
