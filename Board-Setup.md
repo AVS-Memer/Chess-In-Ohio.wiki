@@ -66,3 +66,44 @@
 <tr><td></td><td></td><td>CM</td><td>BD</td><td>CM</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td>RT</td><td></td><td></td><td></td></tr>
 </table>
+<h2>Diamond 4</h2>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>BQ</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>DP</td><td>RK</td><td>DP</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>NF</td><td>LL</td><td>BD</td><td>LL</td><td>NF</td><td></td><td></td></tr>
+<tr><td></td><td>CC</td><td>LL</td><td>PG</td><td>PG</td><td>PG</td><td>LL</td><td>CC</td><td></td></tr>
+<tr><td>NK</td><td>RK</td><td>BD</td><td>PG</td><td>KG</td><td>PG</td><td>BD</td><td>RK</td><td>NK</td></tr>
+<tr><td></td><td>AB</td><td>LL</td><td>PG</td><td>PG</td><td>PG</td><td>LL</td><td>AB</td><td></td></tr>
+<tr><td></td><td></td><td>NF</td><td>LL</td><td>BD</td><td>LL</td><td>NF</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>DP</td><td>RK</td><td>DP</td><td></td><td></td><td></td></tr>
+</table>		
+<h2>Diamond 5</h2>
+<table>
+<tr><td></td><td></td><td></td><td>RT</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>NT</td><td>BD</td><td>NT</td><td></td><td></td></tr>
+<tr><td></td><td>NT</td><td>PG</td><td>PG</td><td>PG</td><td>NT</td><td></td></tr>
+<tr><td>RT</td><td>BD</td><td>PG</td><td>QN</td><td>PG</td><td>BD</td><td>RT</td></tr>
+<tr><td></td><td>NT</td><td>PG</td><td>PG</td><td>PG</td><td>NT</td><td></td></tr>
+<tr><td></td><td></td><td>NT</td><td>BD</td><td>NT</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>RT</td><td></td><td></td><td></td></tr>
+</table>
+<h2>Diamond 6</h2>
+<table>
+<tr><td></td><td></td><td></td><td>TP</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>BP</td><td>BP</td><td>BP</td><td></td><td></td></tr>
+<tr><td></td><td>EF</td><td>PG</td><td>PG</td><td>PG</td><td>EF</td><td></td></tr>
+<tr><td>CN</td><td>EF</td><td>PG</td><td>ZT</td><td>PG</td><td>EF</td><td>CN</td></tr>
+<tr><td></td><td>EF</td><td>PG</td><td>PG</td><td>PG</td><td>EF</td><td></td></tr>
+<tr><td></td><td></td><td>BG</td><td>BP</td><td>BP</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>TP</td><td></td><td></td><td></td></tr>
+</table>
+<h2>Diamond 7</h2>
+<table>
+<tr><td></td><td></td><td></td><td>SB</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>WK</td><td>BD</td><td>WK</td><td></td><td></td></tr>
+<tr><td></td><td>WK</td><td>BZ</td><td>BP</td><td>BZ</td><td>WK</td><td></td></tr>
+<tr><td>SB</td><td>BD</td><td>EF</td><td>NZ</td><td>EF</td><td>BD</td><td>SB</td></tr>
+<tr><td></td><td>WK</td><td>BZ</td><td>BP</td><td>BZ</td><td>WK</td><td></td></tr>
+<tr><td></td><td></td><td>WK</td><td>BD</td><td>WK</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>SB</td><td></td><td></td><td></td></tr>
+</table>
