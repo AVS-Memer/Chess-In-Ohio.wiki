@@ -49,17 +49,20 @@
 <h2>Diamond 2</h2>
 <table>
 <tr><td></td><td></td><td></td><td>HV</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td>OF</td><td>MK</td><td>OF</td><td></td><td></td></tr>
-<tr><td></td><td>OF</td><td>BZ</td><td>MK</td><td>BZ</td><td>OF</td><td></td></tr>
-<tr><td>HV</td><td>MK</td><td>MK</td><td>ZT</td><td>MK</td><td>MK</td><td>HV</td></tr>
-<tr><td></td><td>OF</td><td>BZ</td><td>MK</td><td>BZ</td><td>OF</td><td></td></tr>
-<tr><td></td><td></td><td>OF</td><td>MK</td><td>OF</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>WK</td><td>WK</td><td>WK</td><td></td><td></td></tr>
+<tr><td></td><td>WK</td><td>PG</td><td>PG</td><td>PG</td><td>WK</td><td></td></tr>
+<tr><td>HV</td><td>WK</td><td>PG</td><td>NZ</td><td>PG</td><td>WK</td><td>HV</td></tr>
+<tr><td></td><td>WK</td><td>PG</td><td>PG</td><td>PG</td><td>WK</td><td></td></tr>
+<tr><td></td><td></td><td>WK</td><td>WK</td><td>WK</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td>HV</td><td></td><td></td><td></td></tr>
 </table>
-			HV			
-		WK	WK	WK		
-	WK	PG	PG	PG	WK	
-HV	WK	PG	NZ	PG	WK	HV
-	WK	PG	PG	PG	WK	
-		WK	WK	WK		
-			HV			
+<h2>Diamond 3</h2>
+<table>
+<tr><td></td><td></td><td></td><td>RT</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>CM</td><td>BD</td><td>CM</td><td></td><td></td></tr>
+<tr><td></td><td>CM</td><td>PG</td><td>PG</td><td>PG</td><td>CM</td><td></td></tr>
+<tr><td>RT</td><td>BD</td><td>PG</td><td>AZ</td><td>PG</td><td>BD</td><td>RT</td></tr>
+<tr><td></td><td>CM</td><td>PG</td><td>PG</td><td>PG</td><td>CM</td><td></td></tr>
+<tr><td></td><td></td><td>CM</td><td>BD</td><td>CM</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>RT</td><td></td><td></td><td></td></tr>
+</table>
